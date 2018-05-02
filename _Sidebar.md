@@ -3,3 +3,4 @@
 [Сценарии](Сценарии)<br/>
 &emsp;[Типы данных](Сценарии#data_types)<br/>
 &emsp;&emsp;[Кнопка](Сценарии#type_button)<br/>
+&emsp;&emsp;[Переключатель](Сценарии#type_toggle)<br/>
