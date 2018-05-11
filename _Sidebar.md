@@ -8,3 +8,7 @@
 &emsp;&emsp;[Дата и время](Сценарии#type_date)<br/>
 &emsp;&emsp;[Статус](Сценарии#type_state)<br/>
 &emsp;&emsp;[Геокоординаты](Сценарии#type_geo)<br/>
+&emsp;[Типы сценариев](Сценарии#scen_types)<br/>
+&emsp;&emsp;[Одиночный сценарий](Сценарии#type2_single)<br/>
+&emsp;&emsp;[Сложный сценарий](Сценарии#type2_complex)<br/>
+&emsp;&emsp;[Удаленное действие](Сценарии#type2_remote)<br/>
