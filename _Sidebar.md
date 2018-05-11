@@ -11,4 +11,4 @@
 &emsp;[Типы сценариев](Сценарии#scen_types)<br/>
 &emsp;&emsp;[Одиночный сценарий](Сценарии#type2_single)<br/>
 &emsp;&emsp;[Сложный сценарий](Сценарии#type2_complex)<br/>
-&emsp;&emsp;[Удаленное действие](Сценарии#type2_remote)<br/>
+&emsp;&emsp;[Удаленный сценарий](Сценарии#type2_remote)<br/>
