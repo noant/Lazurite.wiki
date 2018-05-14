@@ -24,3 +24,9 @@
 &emsp;&emsp;&emsp;[Предыдущее значение](Встроенные-действия#previous)<br/>
 &emsp;&emsp;&emsp;[Значение существующего<br/>&emsp;&emsp;&emsp;сценария](Встроенные-действия#get_existing)<br/>
 &emsp;&emsp;&emsp;[Выполнить<br/>&emsp;&emsp;&emsp;существующий сценарий](Встроенные-действия#set_existing)<br/>
+&emsp;&emsp;[Общие действия](Общие-действия)<br/>
+&emsp;&emsp;&emsp;[Дата и время сейчас](Общие-действия#datetime)<br/>
+&emsp;&emsp;&emsp;[Ожидание](Общие-действия#wait)<br/>
+&emsp;&emsp;&emsp;[Вывод сообщения](Общие-действия#message)<br/>
+&emsp;&emsp;&emsp;[Выполнить команду](Общие-действия#cmd)<br/>
+&emsp;&emsp;&emsp;[Убить процесс](Общие-действия#kill_proc)<br/>
