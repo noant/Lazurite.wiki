@@ -23,4 +23,4 @@
 &emsp;&emsp;&emsp;[Входящее значение](Встроенные-действия#input)<br/>
 &emsp;&emsp;&emsp;[Предыдущее значение](Встроенные-действия#previous)<br/>
 &emsp;&emsp;&emsp;[Значение существующего<br/>&emsp;&emsp;&emsp;сценария](Встроенные-действия#get_existing)<br/>
-&emsp;&emsp;&emsp;[Выполнить существующий<br/>&emsp;&emsp;&emsp;сценарий](Встроенные-действия#set_existing)<br/>
+&emsp;&emsp;&emsp;[Выполнить<br/>&emsp;&emsp;&emsp;существующий сценарий](Встроенные-действия#set_existing)<br/>
