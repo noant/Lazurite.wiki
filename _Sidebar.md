@@ -34,5 +34,5 @@
 &emsp;&emsp;&emsp;[Пользователь в локации](Геолокация-пользователя#inplace)<br/>
 &emsp;&emsp;&emsp;[Текущая локация<br/>&emsp;&emsp;&emsp;пользователя](Геолокация-пользователя#get_place)<br/>
 &emsp;&emsp;&emsp;[Расстояние между<br/>&emsp;&emsp;&emsp;пользователем и<br/>&emsp;&emsp;&emsp;выбранным местом](Геолокация-пользователя#get_distance)<br/>
-&emsp;&emsp;&emsp;[Геокоординаты пользователя](Геолокация-пользователя#get_coords)<br/>
-&emsp;&emsp;&emsp;[Открыть геокоординаты пользователя](Геолокация-пользователя#open_coords)<br/>
+&emsp;&emsp;&emsp;[Геокоординаты<br/>&emsp;&emsp;&emsp;пользователя](Геолокация-пользователя#get_coords)<br/>
+&emsp;&emsp;&emsp;[Открыть геокоординаты<br/>&emsp;&emsp;&emsp;пользователя](Геолокация-пользователя#open_coords)<br/>
