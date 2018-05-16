@@ -45,3 +45,6 @@
 &emsp;&emsp;[Мультимедиа клавиши](Мультимедиа-клавиши)<br/>
 &emsp;&emsp;[Управление процессом](Управление-процессом)<br/>
 &emsp;&emsp;[Работа со звуком](Работа-со-звуком)<br/>
+&emsp;&emsp;[Modbus](Modbus)<br/>
+&emsp;&emsp;&emsp;[Чтение и запись<br/>&emsp;&emsp;&emsp;ячейки](Modbus#coil)<br/>
+&emsp;&emsp;&emsp;[Чтение и запись<br/>&emsp;&emsp;&emsp;регистров](Modbus#register)<br/>
