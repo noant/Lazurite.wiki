@@ -49,3 +49,5 @@
 &emsp;&emsp;&emsp;[Чтение и запись<br/>&emsp;&emsp;&emsp;ячейки](Modbus#coil)<br/>
 &emsp;&emsp;&emsp;[Чтение и запись<br/>&emsp;&emsp;&emsp;регистров](Modbus#register)<br/>
 &emsp;&emsp;[Z-Wave](ZWave)<br/>
+&emsp;[Другие параметры сценария](Другие-параметры-сценария)<br/>
+&emsp;[Безопасность сценария](Безопасность-сценария)<br/>
