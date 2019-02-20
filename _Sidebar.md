@@ -39,7 +39,7 @@
 &emsp;&emsp;&emsp;[Открыть геокоординаты<br/>&emsp;&emsp;&emsp;пользователя](Геолокация-пользователя#open_coords)<br/>
 &emsp;&emsp;[Wake-on-Lan](WakeOnLan)<br/>
 &emsp;&emsp;[Отправка сообщений](Отправка-сообщений)<br/>
-&emsp;&emsp;&emsp;[Сообщение пользователю](Отправка-сообщений#user)<br/>
+&emsp;&emsp;&emsp;[Сообщение<br/>&emsp;&emsp;&emsp;пользователю](Отправка-сообщений#user)<br/>
 &emsp;&emsp;&emsp;[Сообщение<br/>&emsp;&emsp;&emsp;пользователям](Отправка-сообщений#users)<br/>
 &emsp;&emsp;&emsp;[Сообщение всем<br/>&emsp;&emsp;&emsp;пользователям](Отправка-сообщений#all)<br/>
 &emsp;&emsp;[Мультимедиа клавиши](Мультимедиа-клавиши)<br/>
