@@ -10,7 +10,7 @@
 Lazurite - это программное обеспечение для управления системами умного дома. 
 Позволяет создавать [триггеры](Триггеры) и сложные [сценарии](Сценарии) с [условиями](Конструктор-сложных-сценариев#action1_if) и [циклами](Конструктор-сложных-сценариев#action1_while), т.е. пользователь может «запрограммировать» свой умный дом с помощью встроенного [конструктора](Конструктор-сложных-сценариев) на любые свои нужды.
 
-<a href="https://github.com/noant/Lazurite/wiki/%D0%9A%D0%BB%D0%B8%D0%B5%D0%BD%D1%82-Lazurite"><img align="right" src="https://raw.githubusercontent.com/wiki/noant/Lazurite/pics/client_main.jpg" /></a>
+<a href="https://github.com/noant/Lazurite/wiki/%D0%9A%D0%BB%D0%B8%D0%B5%D0%BD%D1%82-Lazurite"><img align="right" width="27%" src="https://raw.githubusercontent.com/wiki/noant/Lazurite/pics/client_main.jpg" /></a>
 
 Lazurite является открытой системой, которую можно дополнять [своими](Создание-плагинов) или сторонними [плагинами](Плагины).
 
@@ -36,7 +36,7 @@ _В качестве примера можно привести динамику
 
 _Например, в большом доме можно создать распределенную систему, в которой несколько узлов с установленным Lazurite будут стоять на разных этажах (комнатах, корпусах), с которыми будет связываться центральное устройство Lazurite. Администратор сконфигурирует систему и определит, насколько будут самостоятельными подчиненные устройства, будут ли они использоваться как простые исполнители или же в них будет заложена некоторая автономность._
 
-<a href="https://github.com/noant/Lazurite/wiki/%D0%9E%D1%82%D0%BF%D1%80%D0%B0%D0%B2%D0%BA%D0%B0-%D1%81%D0%BE%D0%BE%D0%B1%D1%89%D0%B5%D0%BD%D0%B8%D0%B9"><img align="right" width="40%" src="https://raw.githubusercontent.com/wiki/noant/Lazurite/pics/action2_message_android.jpg" /></a>
+<a href="https://github.com/noant/Lazurite/wiki/%D0%9E%D1%82%D0%BF%D1%80%D0%B0%D0%B2%D0%BA%D0%B0-%D1%81%D0%BE%D0%BE%D0%B1%D1%89%D0%B5%D0%BD%D0%B8%D0%B9"><img align="right" width="27%" src="https://raw.githubusercontent.com/wiki/noant/Lazurite/pics/action2_message_android.jpg" /></a>
 
 Помимо прочего, сервер Lazurite может рассылать сообщения на клиентские приложения. Пользователь может заложить в сценарии функционал [«нотификаций»](Отправка-сообщений). 
 
