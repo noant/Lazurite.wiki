@@ -44,9 +44,9 @@ _В качестве примера можно привести следующи
 
 Выполнять сценарии и просмотреть значения сценариев можно через [клиентское приложение](Клиент-Lazurite) или через окно [«быстрого запуска»](Начало-работы). Они имеют схожую структуру и оформлены в виде «плиток».
 
-<a href="https://github.com/noant/Lazurite/wiki/%D0%A1%D1%86%D0%B5%D0%BD%D0%B0%D1%80%D0%B8%D0%B8#type2_complex"><img align="right" width="40%" src="https://raw.githubusercontent.com/wiki/noant/Lazurite/pics/type2_complex.jpg" /></a>
 
 Итак, короткий список особенностей:
+<a href="https://github.com/noant/Lazurite/wiki/%D0%A1%D1%86%D0%B5%D0%BD%D0%B0%D1%80%D0%B8%D0%B8#type2_complex"><img align="right" width="40%" src="https://raw.githubusercontent.com/wiki/noant/Lazurite/pics/type2_complex.jpg" /></a>
 * сложные [сценарии](Сценарии) с [условиями](Конструктор-сложных-сценариев#action1_if) и [циклами](Конструктор-сложных-сценариев#action1_while);
 * расширение функционала за счет установки или написания плагинов;
 * защита от взлома путем использования SSL и шифрования по [«секретному ключу»](Настройка-сервера);
